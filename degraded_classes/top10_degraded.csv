@@ -1,0 +1,11 @@
+Class_Index,Synset,Class_Name,Base_Correct,Base_Total,Base_Accuracy,FT_Correct,FT_Total,FT_Accuracy,Degradation
+713,n03924679,photocopier,47,50,94.0,8,50,16.0,-78.0
+195,n02096585,Boston Terrier,44,50,88.0,7,50,14.0,-74.0
+198,n02097209,Standard Schnauzer,37,50,74.0,2,50,4.0,-70.0
+169,n02090622,borzoi,40,50,80.0,5,50,10.0,-70.0
+255,n02111129,Leonberger,48,50,96.0,16,50,32.0,-64.0
+218,n02102177,Welsh Springer Spaniel,36,50,72.0,4,50,8.0,-64.0
+261,n02112350,Keeshond,39,50,78.0,7,50,14.0,-64.0
+225,n02105162,Malinois,41,50,82.0,9,50,18.0,-64.0
+174,n02091467,Norwegian Elkhound,39,50,78.0,8,50,16.0,-62.0
+214,n02101006,Gordon Setter,35,50,70.0,5,50,10.0,-60.0
